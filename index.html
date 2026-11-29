@@ -205,7 +205,7 @@
     .pledge-grid h3::before { content: "✦ "; font-size: 15px; vertical-align: 2px; }
     .pledge-grid p { font-size: 14px; }
     /* Thư viện ảnh & video */
-    .gallery { display: grid; grid-template-columns: repeat(4, 1fr); grid-auto-rows: 220px; gap: 14px; }
+    .gallery { display: grid; grid-template-columns: repeat(4, 1fr); grid-auto-rows: 220px; grid-auto-flow: dense; gap: 14px; }
     .gallery figure { margin: 0; position: relative; overflow: hidden; border-radius: 14px; background: #d8c6a8; }
     .gallery img, .gallery video { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform .4s; }
     .gallery figure:hover img { transform: scale(1.04); }
@@ -294,10 +294,6 @@
       .brand-text { min-width: 0; }
       .brand-text strong { overflow: hidden; text-overflow: ellipsis; }
       nav .nav-cta { white-space: nowrap; padding: 8px 12px; }
-    }
-    @media (max-width: 360px) {
-      .brand-text strong { font-size: 15.5px; }
-      .brand svg { width: 36px; height: 36px; }
       .hero { padding: 44px 16px 52px; }
       .section { padding: 56px 16px; }
       .hero-card, .info-box, form { padding: 24px 20px; }
@@ -319,6 +315,10 @@
       .mobile-bar .call { background: var(--wood-dark); }
       .mobile-bar .zalo { background: #0068ff; }
       body { padding-bottom: 52px; }
+    }
+    @media (max-width: 360px) {
+      .brand-text strong { font-size: 15.5px; }
+      .brand svg { width: 36px; height: 36px; }
     }
     @media (prefers-reduced-motion: reduce) {
       html { scroll-behavior: auto; }
@@ -415,18 +415,10 @@
         <article class="product-card" data-cat="nen">
           <div class="product-art">
             <span class="badge">Bán chạy</span>
-            <!-- Có ảnh thật thì thay khối <svg> dưới bằng: <img src="anh/huong-tram.jpg" alt="Bó hương trầm tự nhiên" loading="lazy"> -->
-            <svg viewBox="0 0 160 120" aria-hidden="true">
-              <g stroke="#5c3318" stroke-width="3" stroke-linecap="round">
-                <path d="M60 110V40M70 110V34M80 110V30M90 110V34M100 110V40"/>
-              </g>
-              <g stroke="#a87a2c" stroke-width="6" stroke-linecap="round" opacity=".9"><path d="M60 110V70M70 110V66M80 110V62M90 110V66M100 110V70"/></g>
-              <rect x="54" y="88" width="52" height="8" rx="2" fill="#8a2b1d"/>
-              <path d="M80 26c-6-8 6-12 0-20M70 30c-5-6 4-9 0-15" stroke="#9a8a78" stroke-width="1.5" fill="none" stroke-linecap="round"/>
-            </svg>
+            <img src="anh/sp-huong-tram.jpg" alt="Bó hương trầm bắc Tuệ Thiện đóng gói" loading="lazy" width="640" height="480">
           </div>
           <div class="product-body">
-            <span class="art-caption">Bột trầm &amp; keo bời lời</span>
+            <span class="art-caption">Bột trầm bắc &amp; keo bời lời</span>
             <h3>Hương Trầm Tự Nhiên</h3>
             <p>Hương thơm trầm ấm, sâu lắng, giúp không gian thờ tự thêm trang nghiêm và thư thái.</p>
             <div class="meta"><span>Thời gian cháy: ~45–50 phút/nén</span><span>Quy cách: bó 100 nén</span></div>
@@ -442,15 +434,7 @@
         <article class="product-card" data-cat="nen">
           <div class="product-art">
             <span class="badge">Thơm ấm</span>
-            <svg viewBox="0 0 160 120" aria-hidden="true">
-              <g transform="rotate(-18 80 60)">
-                <rect x="30" y="48" width="100" height="16" rx="8" fill="#8b4a22"/>
-                <path d="M34 56h92" stroke="#b56a35" stroke-width="3"/>
-                <rect x="38" y="68" width="88" height="14" rx="7" fill="#6e3818"/>
-                <path d="M42 75h80" stroke="#a45b2a" stroke-width="2.5"/>
-              </g>
-              <path d="M52 30l6 6M58 30l-6 6M108 92l5 5M113 92l-5 5" stroke="#a87a2c" stroke-width="2" stroke-linecap="round"/>
-            </svg>
+            <img src="anh/sp-huong-que.jpg" alt="Gói hương quế Hương Sạch Tuệ Thiện" loading="lazy" width="640" height="480">
           </div>
           <div class="product-body">
             <span class="art-caption">Vỏ quế rừng xay mịn</span>
@@ -491,18 +475,10 @@
         <article class="product-card" data-cat="nu-vong">
           <div class="product-art">
             <span class="badge">Thưởng hương</span>
-            <svg viewBox="0 0 160 120" aria-hidden="true">
-              <path d="M50 96l12-34 12 34z" fill="#7a4220"/>
-              <path d="M57 76h10" stroke="#a45b2a" stroke-width="2"/>
-              <circle cx="112" cy="70" r="26" fill="none" stroke="#5c3318" stroke-width="5"/>
-              <circle cx="112" cy="70" r="17" fill="none" stroke="#5c3318" stroke-width="5"/>
-              <circle cx="112" cy="70" r="8" fill="none" stroke="#5c3318" stroke-width="5"/>
-              <path d="M62 58c-5-7 5-10 0-18" stroke="#9a8a78" stroke-width="1.5" fill="none" stroke-linecap="round"/>
-              <rect x="40" y="96" width="44" height="6" rx="2" fill="#a87a2c"/>
-            </svg>
+            <img src="anh/sp-nu-tram.jpg" alt="Hộp nụ trầm bắc Tuệ Thiện" loading="lazy" width="640" height="480">
           </div>
           <div class="product-body">
-            <span class="art-caption">Ép khuôn thủ công</span>
+            <span class="art-caption">Nụ trầm bắc · ép khuôn thủ công</span>
             <h3>Hương Nụ &amp; Hương Vòng</h3>
             <p>Dùng cho lư đồng, thác khói, bàn trà hoặc thắp dài giờ trong các dịp lễ lớn của gia đình.</p>
             <div class="meta"><span>Cháy ~30 phút (nụ) · nhiều giờ (vòng)</span><span>Quy cách: hộp giấy kraft</span></div>
@@ -646,6 +622,10 @@
         <figure><video src="video/xuong-3.mp4" poster="video/xuong-3.jpg" muted loop playsinline preload="none" aria-label="Video bó hương tại xưởng"></video><span class="video-tag">▶ Video</span><figcaption>Bó hương</figcaption></figure>
         <figure class="g-wide"><img src="anh/lam-huong-1.jpg" alt="Chia hương, bó hương trên tấm bìa trong xưởng" loading="lazy" style="object-position:center 70%"><figcaption>Chia và bó hương</figcaption></figure>
         <figure class="g-wide"><video src="video/xuong-6.mp4" poster="video/xuong-6.jpg" muted loop playsinline preload="none" aria-label="Video đóng gói hương"></video><span class="video-tag">▶ Video</span><figcaption>Đóng gói gửi khách</figcaption></figure>
+        <figure class="g-tall"><img src="anh/goi-hut-chan-khong.jpg" alt="Hương sạch Tuệ Thiện đóng gói hút chân không" loading="lazy"><figcaption>Đóng gói hút chân không chống ẩm</figcaption></figure>
+        <figure class="g-tall"><img src="anh/huong-cay.jpg" alt="Cây hương thành phẩm trên tay thợ" loading="lazy"><figcaption>Hương cây thành phẩm</figcaption></figure>
+        <figure class="g-wide"><img src="anh/gian-phoi.jpg" alt="Giàn phơi hương ngoài sân" loading="lazy"><figcaption>Giàn phơi hương ngoài sân</figcaption></figure>
+        <figure class="g-wide"><img src="anh/phoi-huong-cay.jpg" alt="Phơi hương cây trên sân thượng" loading="lazy"><figcaption>Phơi hương cây dưới nắng</figcaption></figure>
       </div>
     </section>
 
