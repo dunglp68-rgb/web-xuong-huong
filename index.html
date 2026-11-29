@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Xưởng Hương Thảo Mộc Tuệ Thiện — Hương sạch làm thủ công</title>
-  <meta name="description" content="Xưởng hương thủ công Tuệ Thiện: hương trầm, hương quế, hương bài, hương nụ và hương vòng làm từ thảo mộc, phơi nắng tự nhiên. Bán sỉ, lẻ, giao toàn quốc. Hotline/Zalo 0964 03 51 52.">
+  <meta name="description" content="Xưởng hương thủ công Tuệ Thiện: hương trầm, quế, bài, ngải cứu, gừng, hương nụ, hương vòng và điếu ngải cứu làm từ thảo mộc, phơi nắng tự nhiên. Bán sỉ, lẻ, giao toàn quốc. Hotline/Zalo 0964 03 51 52.">
   <meta name="theme-color" content="#381e10">
   <link rel="canonical" href="https://web-xuong-huong.vercel.app/">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
@@ -291,6 +291,13 @@
       nav a:not(.nav-cta) { display: none; }
       .brand-text strong { font-size: 17px; }
       .brand-text span { display: none; }
+      .brand-text { min-width: 0; }
+      .brand-text strong { overflow: hidden; text-overflow: ellipsis; }
+      nav .nav-cta { white-space: nowrap; padding: 8px 12px; }
+    }
+    @media (max-width: 360px) {
+      .brand-text strong { font-size: 15.5px; }
+      .brand svg { width: 36px; height: 36px; }
       .hero { padding: 44px 16px 52px; }
       .section { padding: 56px 16px; }
       .hero-card, .info-box, form { padding: 24px 20px; }
@@ -400,6 +407,7 @@
         <button class="filter-btn" aria-pressed="true" data-filter="all">Tất cả</button>
         <button class="filter-btn" aria-pressed="false" data-filter="nen">Hương nén truyền thống</button>
         <button class="filter-btn" aria-pressed="false" data-filter="nu-vong">Hương nụ &amp; hương vòng</button>
+        <button class="filter-btn" aria-pressed="false" data-filter="thao-duoc">Ngải cứu &amp; gừng</button>
       </div>
 
       <div class="product-grid">
@@ -501,6 +509,87 @@
             <div class="price-row">
               <span class="price">95.000đ <small>/ hộp</small></span>
               <button class="order-mini" data-product="Hương Nụ &amp; Hương Vòng">Đặt mua</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- 5. Hương ngải cứu -->
+        <article class="product-card" data-cat="thao-duoc">
+          <div class="product-art">
+            <span class="badge">Mới</span>
+            <!-- Có ảnh thật thì thay khối <svg> dưới bằng: <img src="anh/huong-ngai-cuu.jpg" alt="Hương ngải cứu" loading="lazy"> -->
+            <svg viewBox="0 0 160 120" aria-hidden="true">
+              <path d="M80 112V24" stroke="#5f6b3a" stroke-width="3" stroke-linecap="round"/>
+              <g fill="#7d8a4e">
+                <path d="M80 40c-16-2-26-12-28-22 12 0 24 8 28 22z"/>
+                <path d="M80 56c16-2 26-12 28-22-12 0-24 8-28 22z"/>
+                <path d="M80 72c-18-2-30-12-32-24 14 0 27 9 32 24z"/>
+                <path d="M80 88c18-2 30-12 32-24-14 0-27 9-32 24z"/>
+              </g>
+              <g fill="#a9b57a"><path d="M80 40c-8-4-14-10-18-16M80 56c8-4 14-10 18-16" stroke="#a9b57a" stroke-width="1.2" fill="none"/></g>
+              <rect x="64" y="100" width="32" height="7" rx="2" fill="#8a2b1d"/>
+            </svg>
+          </div>
+          <div class="product-body">
+            <span class="art-caption">Lá ngải cứu phơi khô</span>
+            <h3>Hương Ngải Cứu</h3>
+            <p>Làm từ lá ngải cứu khô tự nhiên, mùi thơm thảo mộc ấm dịu, cho không gian cảm giác thư thái, dễ chịu.</p>
+            <div class="meta"><span>Quy cách &amp; giá: xưởng báo khi liên hệ</span></div>
+            <div class="price-row">
+              <!-- Điền giá khi xưởng báo, ví dụ: <span class="price">80.000đ <small>/ bó</small></span> -->
+              <span class="price">Liên hệ <small>báo giá</small></span>
+              <button class="order-mini" data-product="Hương Ngải Cứu">Đặt mua</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- 6. Điếu ngải cứu -->
+        <article class="product-card" data-cat="thao-duoc">
+          <div class="product-art">
+            <span class="badge">Hơ Đông y</span>
+            <svg viewBox="0 0 160 120" aria-hidden="true">
+              <g transform="rotate(-24 80 64)">
+                <rect x="28" y="54" width="96" height="20" rx="10" fill="#c9b07a"/>
+                <path d="M40 54v20M56 54v20M72 54v20M88 54v20M104 54v20" stroke="#a88f5a" stroke-width="1.5"/>
+                <rect x="116" y="54" width="14" height="20" rx="7" fill="#6e5a44"/>
+                <circle cx="130" cy="64" r="6" fill="#d9542b"/>
+                <circle cx="130" cy="64" r="3" fill="#f6b04a"/>
+              </g>
+              <path d="M128 30c-6-7 5-10 0-18M138 34c-4-5 4-8 0-13" stroke="#9a8a78" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <div class="product-body">
+            <span class="art-caption">Ngải nhung nguyên chất</span>
+            <h3>Điếu Ngải Cứu</h3>
+            <p>Cuốn từ ngải nhung nguyên chất, cháy đều, giữ nhiệt tốt; dùng để hơ ấm huyệt đạo, chườm ấm theo phương pháp Đông y.</p>
+            <div class="meta"><span>Dùng hơ ngoài da, giữ khoảng cách an toàn</span><span>Quy cách &amp; giá: xưởng báo khi liên hệ</span></div>
+            <div class="price-row">
+              <span class="price">Liên hệ <small>báo giá</small></span>
+              <button class="order-mini" data-product="Điếu Ngải Cứu (hơ Đông y)">Đặt mua</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- 7. Hương gừng -->
+        <article class="product-card" data-cat="thao-duoc">
+          <div class="product-art">
+            <span class="badge">Ấm nồng</span>
+            <svg viewBox="0 0 160 120" aria-hidden="true">
+              <g fill="#c79a4e" stroke="#8b6430" stroke-width="2">
+                <path d="M40 74c0-12 12-18 24-14 4-10 18-14 26-6 8-8 24-4 26 8 10 2 14 14 6 22-6 6-16 4-20 0-6 6-18 6-24 0-8 6-22 6-28-2-6 0-10-4-10-8z"/>
+              </g>
+              <g stroke="#8b6430" stroke-width="1.3" fill="none"><path d="M58 70c4 2 8 2 12 0M84 64c4 2 8 2 12 0M100 78c4 2 8 2 12 0"/></g>
+              <path d="M64 60c-2-8 2-14 8-16M96 56c0-8 4-12 10-14" stroke="#7d8a4e" stroke-width="3" stroke-linecap="round" fill="none"/>
+            </svg>
+          </div>
+          <div class="product-body">
+            <span class="art-caption">Gừng già phơi khô</span>
+            <h3>Hương Gừng</h3>
+            <p>Kết hợp củ gừng già phơi khô với bột thảo mộc tự nhiên, hương ấm nồng, dễ chịu, hợp thắp hằng ngày và những ngày trời lạnh.</p>
+            <div class="meta"><span>Quy cách &amp; giá: xưởng báo khi liên hệ</span></div>
+            <div class="price-row">
+              <span class="price">Liên hệ <small>báo giá</small></span>
+              <button class="order-mini" data-product="Hương Gừng">Đặt mua</button>
             </div>
           </div>
         </article>
@@ -623,6 +712,9 @@
                   <option>Hương Quế Thảo Mộc</option>
                   <option>Hương Bài Truyền Thống</option>
                   <option>Hương Nụ &amp; Hương Vòng</option>
+                  <option>Hương Ngải Cứu</option>
+                  <option>Điếu Ngải Cứu (hơ Đông y)</option>
+                  <option>Hương Gừng</option>
                 </select>
               </div>
               <div>
