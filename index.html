@@ -188,9 +188,9 @@
       display: grid; place-items: center;
     }
     /* Khi có ảnh thật: <img src="anh/huong-tram.jpg" alt="..."> thay cho <svg> — ảnh tự lấp đầy khung */
-    .product-art img { width: 100%; height: 100%; object-fit: cover; }
+    .product-art img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
     .product-art svg { width: 62%; height: auto; }
-    .badge {
+    .badge { z-index: 1;
       position: absolute; top: 12px; left: 12px; background: var(--wood-dark); color: var(--gold-light);
       font-size: 11px; padding: 4px 10px; border-radius: 999px; font-weight: 600; letter-spacing: .3px;
     }
@@ -431,7 +431,7 @@
       </div>
       <div class="news-grid">
         <a class="news-card" href="/bai-viet/huong-sach-la-gi-cach-nhan-biet.html">
-          <img src="anh/bo-huong.jpg" alt="Chia và bó hương tại xưởng" loading="lazy" width="600" height="375">
+          <img src="anh/gian-phoi.jpg" alt="Giàn phơi hương ngoài sân xưởng" loading="lazy" width="600" height="375">
           <div class="news-body">
             <div class="news-meta"><b>Hương sạch</b> · 03/12/2026</div>
             <h3>Hương sạch là gì? 5 cách tự nhận biết trước khi thắp</h3>
@@ -513,7 +513,7 @@
         <article class="product-card" data-cat="nen">
           <div class="product-art">
             <span class="badge">Bán chạy</span>
-            <img src="anh/sp-huong-tram.jpg" alt="Bó hương trầm bắc Tuệ Thiện đóng gói" loading="lazy" width="640" height="480">
+            <img src="anh/bo-huong.jpg" alt="Những bó hương nén thành phẩm tại xưởng Tuệ Thiện" loading="lazy" width="640" height="480">
           </div>
           <div class="product-body">
             <span class="art-caption">Bột trầm bắc &amp; keo bời lời</span>
