@@ -90,6 +90,7 @@
       color: var(--wood); background: var(--bg-warm); border: 1px solid var(--border);
       padding: 6px 14px; border-radius: 999px; margin-bottom: 20px; font-weight: 600;
     }
+    .eb-part { white-space: nowrap; }
     h1, h2 { text-wrap: balance; }
     .hero h1 { font-size: clamp(36px, 5.2vw, 58px); color: var(--wood-dark); margin-bottom: 20px; font-weight: 600; }
     .hero h1 em { font-style: italic; color: var(--seal); }
@@ -264,6 +265,7 @@
     .faq summary::after { content: "+"; font-size: 22px; line-height: 1; color: var(--gold); transition: transform .2s; }
     .faq details[open] summary::after { transform: rotate(45deg); }
     .faq details p { padding: 0 0 18px; color: var(--muted); font-size: 14.5px; }
+    .faq details p a { color: var(--wood); font-weight: 600; text-decoration: underline; text-decoration-color: var(--gold); text-underline-offset: 3px; }
 
     /* ---------- Liên hệ & đặt hàng ---------- */
     .contact-grid { display: grid; grid-template-columns: 1fr 1.15fr; gap: 32px; align-items: start; }
@@ -330,6 +332,9 @@
       .brand-text strong { overflow: hidden; text-overflow: ellipsis; }
       nav .nav-cta { white-space: nowrap; padding: 8px 12px; }
       .hero { padding: 44px 16px 52px; }
+      .hero .eyebrow { text-align: center; line-height: 1.6; }
+      .hero .eb-sep { display: none; }
+      .hero .eb-part { display: block; }
       .section { padding: 56px 16px; }
       .hero-card, .info-box, form { padding: 24px 20px; }
       .row-2 { grid-template-columns: 1fr; }
@@ -399,7 +404,7 @@
       </svg>
       <div class="hero-grid">
         <div>
-          <span class="eyebrow">Hương sạch Tuệ Thiện · Tâm tịnh an nhiên</span>
+          <span class="eyebrow"><span class="eb-part">Hương sạch Tuệ Thiện</span><span class="eb-sep"> · </span><span class="eb-part">Tâm tịnh an nhiên</span></span>
           <h1>Giữ trọn nét hương xưa cho <em>không gian thờ tự</em> ấm cúng</h1>
           <p>Mỗi nén hương được sản xuất theo phương pháp truyền thống, tỉ mỉ trong từng công đoạn, từ bột gỗ trầm, vỏ quế, rễ hương bài cùng keo bời lời, phơi đủ nắng gió để làn khói dịu nhẹ, thơm lâu cho gian thờ gia đình.</p>
           <div class="btn-row">
@@ -521,7 +526,7 @@
             <p>Hương thơm trầm ấm, sâu lắng, giúp không gian thờ tự thêm trang nghiêm và thư thái.</p>
             <div class="meta"><span>Thời gian cháy: ~45–50 phút/nén</span><span>Quy cách: bó 100 nén</span></div>
             <div class="price-row">
-              <span class="price">1.200.000đ <small>/ bó</small></span>
+              <span class="price">300.000đ <small>/ bó</small></span>
               <button class="order-mini" data-product="Hương Trầm Tự Nhiên">Đặt mua</button>
             </div>
           </div>
@@ -721,8 +726,7 @@
         <figure><video src="video/xuong-3.mp4" poster="video/xuong-3.jpg" muted loop playsinline preload="none" aria-label="Video bó hương tại xưởng"></video><span class="video-tag">▶ Video</span><figcaption>Bó hương</figcaption></figure>
         <figure class="g-wide"><img src="anh/lam-huong-1.jpg" alt="Chia hương, bó hương trên tấm bìa trong xưởng" loading="lazy" style="object-position:center 70%"><figcaption>Chia và bó hương</figcaption></figure>
         <figure class="g-wide"><video src="video/xuong-6.mp4" poster="video/xuong-6.jpg" muted loop playsinline preload="none" aria-label="Video đóng gói hương"></video><span class="video-tag">▶ Video</span><figcaption>Đóng gói gửi khách</figcaption></figure>
-        <figure class="g-tall"><img src="anh/goi-hut-chan-khong.jpg" alt="Hương sạch Tuệ Thiện đóng gói hút chân không" loading="lazy"><figcaption>Đóng gói hút chân không chống ẩm</figcaption></figure>
-        <figure class="g-tall"><img src="anh/huong-cay.jpg" alt="Cây hương thành phẩm trên tay thợ" loading="lazy"><figcaption>Hương cây thành phẩm</figcaption></figure>
+        <figure class="g-tall g-wide"><img src="anh/huong-cay.jpg" alt="Cây hương thành phẩm trên tay thợ" loading="lazy"><figcaption>Hương cây thành phẩm</figcaption></figure>
         <figure class="g-wide"><img src="anh/gian-phoi.jpg" alt="Giàn phơi hương ngoài sân" loading="lazy"><figcaption>Giàn phơi hương ngoài sân</figcaption></figure>
         <figure class="g-wide"><img src="anh/phoi-huong-cay.jpg" alt="Phơi hương cây trên sân thượng" loading="lazy"><figcaption>Phơi hương cây dưới nắng</figcaption></figure>
       </div>
@@ -749,7 +753,7 @@
         </details>
         <details>
           <summary>Bảo quản hương thế nào cho khỏi ẩm?</summary>
-          <p>Để hương nơi khô ráo, tránh ẩm và ánh nắng gắt trực tiếp, buộc kín túi sau khi dùng. Ngày nồm nên để hương trong hộp kín hoặc túi zip.</p>
+          <p>Để hương nơi khô ráo, tránh ẩm và ánh nắng gắt trực tiếp, buộc kín túi sau khi dùng. Ngày nồm nên để hương trong hộp kín hoặc túi zip. Xem thêm: <a href="/bai-viet/bao-quan-huong-ngay-nom.html">Bảo quản hương ngày nồm: giữ hương khô để thắp cháy đều</a>.</p>
         </details>
       </div>
     </section>

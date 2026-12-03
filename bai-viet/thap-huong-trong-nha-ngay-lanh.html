@@ -12,6 +12,7 @@
   <meta property="og:title" content="Thắp hương trong nhà ngày lạnh: giữ phòng thoáng thế nào | Xưởng Hương Tuệ Thiện" />
   <meta property="og:description" content="Trời rét đóng kín cửa mà vẫn muốn thắp hương? Vài thói quen nhỏ để phòng thờ thoáng: hé cửa, thắp vừa đủ, mở thoáng sau khi thắp, cẩn thận lửa." />
   <meta property="og:url" content="https://web-xuong-huong.vercel.app/bai-viet/thap-huong-trong-nha-ngay-lanh.html" />
+  <meta property="og:image" content="https://web-xuong-huong.vercel.app/anh/gian-phoi.jpg" />
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@300;400;500;600&family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet">
@@ -52,18 +53,19 @@
       flex-wrap: wrap; gap: 12px;
     }
     .brand { display: flex; align-items: center; gap: 12px; color: var(--gold-light); text-decoration: none; }
-    .seal {
-      width: 38px; height: 38px;
-      border: 1.5px solid var(--gold-light); border-radius: 8px;
-      display: grid; place-items: center;
-      font-family: 'Cormorant Garamond', serif; font-weight: 700; font-size: 20px;
-      color: var(--gold-light);
-    }
+    .brand svg { width: 40px; height: 40px; flex: none; }
     .brand-text strong { display: block; font-size: 19px; font-family: 'Cormorant Garamond', serif; letter-spacing: 0.5px; }
     .brand-text span { display: block; font-size: 11px; color: #d8c6a8; text-transform: uppercase; letter-spacing: 1.2px; }
     nav { display: flex; gap: 22px; flex-wrap: wrap; }
     nav a { color: #f6ede0; text-decoration: none; font-size: 14px; font-weight: 500; transition: color 0.2s; }
     nav a:hover, nav a[aria-current] { color: var(--gold-light); }
+    nav .nav-cta { background: var(--gold); color: #fff; padding: 8px 16px; border-radius: 8px; }
+    nav .nav-cta:hover { color: #fff; background: #92681f; }
+    .cover { margin: 0 0 1.6em; border-radius: 14px; overflow: hidden; border: 1px solid var(--border); box-shadow: var(--shadow); }
+    .cover img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; }
+    .post-card.has-thumb { display: flex; gap: 18px; align-items: flex-start; }
+    .post-card .thumb { flex: none; width: 168px; aspect-ratio: 4 / 3; height: auto; object-fit: cover; border-radius: 10px; }
+    .mobile-bar { display: none; }
 
     .page-head {
       background: radial-gradient(circle at top right, #efe4cf 0%, var(--bg-paper) 60%);
@@ -136,6 +138,29 @@
     .bang th { background: var(--bg-warm); }
     footer { text-align: center; padding: 28px 20px; background: #2b160b; color: #cbbba2; font-size: 14px; }
     footer a { color: var(--gold-light); }
+    @media (max-width: 720px) {
+      .nav-wrap { flex-wrap: nowrap; }
+      nav a:not(.nav-cta) { display: none; }
+      nav .nav-cta { white-space: nowrap; padding: 8px 12px; }
+      .brand { min-width: 0; }
+      .brand-text { min-width: 0; }
+      .brand-text strong { font-size: 17px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+      .brand-text span { display: none; }
+      .mobile-bar {
+        display: grid; grid-template-columns: 1fr 1fr; position: fixed; left: 0; right: 0; bottom: 0; z-index: 99;
+        box-shadow: 0 -6px 20px rgba(0, 0, 0, .12);
+      }
+      .mobile-bar a { display: flex; align-items: center; justify-content: center; gap: 8px; padding: 14px 8px; color: #fff; text-decoration: none; font-weight: 600; font-size: 15px; }
+      .mobile-bar svg { width: 20px; height: 20px; }
+      .mobile-bar .call { background: var(--wood-dark); }
+      .mobile-bar .zalo { background: #0068ff; }
+      body { padding-bottom: 52px; }
+      .eyebrow { text-wrap: balance; letter-spacing: 1.4px; }
+      .post-card.has-thumb { gap: 12px; }
+      .post-card .thumb { width: 96px; }
+      .post-card.has-thumb h3 { font-size: 21px; }
+      .post-card.has-thumb p { display: none; }
+    }
     @media (max-width: 600px) {
       header { padding: 12px 16px; }
       nav { gap: 14px; }
@@ -143,14 +168,14 @@
       .article, .list-wrap { padding-left: 16px; padding-right: 16px; }
     }
   </style>
-  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Thắp hương trong nhà ngày lạnh: giữ phòng thoáng thế nào", "description": "Trời rét đóng kín cửa mà vẫn muốn thắp hương? Vài thói quen nhỏ để phòng thờ thoáng: hé cửa, thắp vừa đủ, mở thoáng sau khi thắp, cẩn thận lửa.", "datePublished": "2026-12-03", "inLanguage": "vi", "mainEntityOfPage": "https://web-xuong-huong.vercel.app/bai-viet/thap-huong-trong-nha-ngay-lanh.html", "author": {"@type": "Organization", "name": "Xưởng Hương Tuệ Thiện"}, "publisher": {"@type": "Organization", "name": "Xưởng Hương Tuệ Thiện"}}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "image": "https://web-xuong-huong.vercel.app/anh/gian-phoi.jpg", "headline": "Thắp hương trong nhà ngày lạnh: giữ phòng thoáng thế nào", "description": "Trời rét đóng kín cửa mà vẫn muốn thắp hương? Vài thói quen nhỏ để phòng thờ thoáng: hé cửa, thắp vừa đủ, mở thoáng sau khi thắp, cẩn thận lửa.", "datePublished": "2026-12-03", "inLanguage": "vi", "mainEntityOfPage": "https://web-xuong-huong.vercel.app/bai-viet/thap-huong-trong-nha-ngay-lanh.html", "author": {"@type": "Organization", "name": "Xưởng Hương Tuệ Thiện"}, "publisher": {"@type": "Organization", "name": "Xưởng Hương Tuệ Thiện"}}</script>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Thắp hương trong phòng kín có được không?", "acceptedAnswer": {"@type": "Answer", "text": "Thắp được, nhưng nên hé cửa cho khói có lối ra, thắp ít nén, thắp xong mở thoáng một lúc. Điều này đúng với mọi loại hương."}}, {"@type": "Question", "name": "Ngày lạnh nên thắp bao nhiêu nén hương?", "acceptedAnswer": {"@type": "Answer", "text": "Tùy nếp nhà mình, nhiều nhà thắp một hoặc ba nén. Phòng đóng cửa thì không cần thắp nhiều nén cùng lúc."}}, {"@type": "Question", "name": "Thắp hương thấy cay mắt thì làm sao?", "acceptedAnswer": {"@type": "Answer", "text": "Mở cửa cho thoáng, thắp ít nén lại, xem hương có bị ẩm không. Nếu vẫn thấy hắc, cay mắt, nên cân nhắc đổi loại hương và hỏi rõ người bán hương làm từ gì."}}, {"@type": "Question", "name": "Có nên để hương cháy qua đêm không?", "acceptedAnswer": {"@type": "Answer", "text": "Không nên. Thắp sớm để hương kịp cháy hết; nếu chưa hết thì dập hẳn trước khi đi ngủ hoặc ra khỏi nhà."}}, {"@type": "Question", "name": "Nhà có trẻ nhỏ, có người mang thai thì thắp hương thế nào?", "acceptedAnswer": {"@type": "Answer", "text": "Để bát hương, diêm, bật lửa xa tầm tay trẻ nhỏ. Người mang thai, người có bệnh về hô hấp hay dị ứng khói thì nên hỏi ý kiến nhân viên y tế."}}]}</script>
 </head>
 <body>
   <header>
     <div class="nav-wrap">
       <a href="/" class="brand">
-        <div class="seal">H</div>
+        <svg viewBox="0 0 64 64" aria-hidden="true"><rect x="3" y="3" width="58" height="58" rx="10" fill="#8a2b1d"/><rect x="9" y="9" width="46" height="46" rx="6" fill="none" stroke="#f3dca6" stroke-width="2"/><text x="32" y="42" font-family="Cormorant Garamond, Georgia, serif" font-size="27" font-weight="700" fill="#f3dca6" text-anchor="middle">TT</text></svg>
         <div class="brand-text">
           <strong>Xưởng Hương Tuệ Thiện</strong>
           <span>Hương sạch từ thảo mộc</span>
@@ -162,7 +187,7 @@
         <a href="/#hinh-anh">Hình ảnh</a>
         <a href="/#hoi-dap">Hỏi đáp</a>
         <a href="/bai-viet/" aria-current="page">Bài viết</a>
-        <a href="/#dat-hang">Đặt hàng</a>
+        <a class="nav-cta" href="/#dat-hang">Đặt hàng</a>
       </nav>
     </div>
   </header>
@@ -178,6 +203,7 @@
 
   <main>
     <article class="article">
+      <figure class="cover"><img src="/anh/gian-phoi.jpg" alt="Giàn phơi hương ngoài sân xưởng" width="1600" height="900" style="object-position:center" fetchpriority="high"></figure>
       <p class="lead">Những hôm gió mùa về, nhà nào cũng đóng kín cửa cho đỡ rét. Nhưng tối đến, những hôm rằm, mùng một, nhà mình vẫn muốn thắp nén hương lên gian thờ. Cửa đóng thế thì khói hương đi đâu? Bài này Tuệ Thiện kể vài thói quen nhỏ để thắp hương ngày lạnh mà phòng vẫn thoáng, nhà vẫn ấm.</p>
       <h2>Vì sao ngày lạnh nên để ý chuyện thoáng phòng</h2>
       <p>Ngày nắng ấm, cửa mở, khói hương tự bay ra ngoài. Ngày rét, cửa đóng, rèm buông, khói và mùi không có lối đi, cứ quẩn lại trong phòng.</p>
@@ -231,5 +257,9 @@
     Xưởng Hương Thảo Mộc Tuệ Thiện · Làng nghề truyền thống thôn Văn La, xã Hoà Phú, thành phố Hà Nội<br>
     Điện thoại / Zalo: <a href="tel:0964035152">0964 03 51 52</a> (07:30–21:00) · <a href="https://zalo.me/0964035152" target="_blank" rel="noopener">Nhắn Zalo</a>
   </footer>
+  <div class="mobile-bar">
+    <a class="call" href="tel:0964035152"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1L6.6 10.8z"/></svg>Gọi xưởng</a>
+    <a class="zalo" href="https://zalo.me/0964035152" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 3C6.5 3 2 6.8 2 11.5c0 2.6 1.4 4.9 3.6 6.5L5 21.5l3.7-2.1c1 .3 2.1.4 3.3.4 5.5 0 10-3.8 10-8.5S17.5 3 12 3z"/></svg>Nhắn Zalo</a>
+  </div>
 </body>
 </html>
